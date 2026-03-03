@@ -21,7 +21,7 @@
                 $aluno = $_POST['aluno'];
                 $nota = $_POST['nota'];
 
-                if ($nota <= 1.7) {
+                if ($nota < 1.7) {
                     echo "<h3>Resultado:</h3>
                     <b>Aluno:</b> $aluno <br>
                     <b>Situação:</b> <b style='color: red;'>Reprovado</b>, não poderá realizar o exame<br>";
@@ -31,7 +31,7 @@
                         <b>Aluno:</b> $aluno <br>
                         <b>Situação:</b> <b style='color: green;'>Aprovado</b> <br>";
                 } 
-                if ($nota < 7 and $nota > 1.7) {
+                if ($nota < 7 and $nota >= 1.7) {
                     echo "<h3>Resultado:</h3>
                         <b>Aluno:</b> $aluno <br>
                     <b>Situação:</b> <b style='color: orange;'>Exame</b> <br>
@@ -40,4 +40,5 @@
             ?>
         <div>
     </body>
+
 </html>
